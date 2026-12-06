@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-05",
-  "total_citations": 1005,
+  "updated": "2026-12-06",
+  "total_citations": 1010,
   "papers": {
     "qmf": {
-      "citations": 340,
+      "citations": 342,
       "stars": 136
     },
     "survey": {
-      "citations": 280,
+      "citations": 282,
       "stars": 53
     },
     "empo": {
@@ -15,7 +15,7 @@
       "stars": 105
     },
     "cml": {
-      "citations": 97,
+      "citations": 98,
       "stars": 20
     },
     "come": {
