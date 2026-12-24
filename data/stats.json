@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-23",
-  "total_citations": 1048,
+  "updated": "2026-12-24",
+  "total_citations": 1044,
   "papers": {
     "qmf": {
-      "citations": 357,
+      "citations": 364,
       "stars": 136
     },
     "survey": {
@@ -19,7 +19,7 @@
       "stars": 20
     },
     "come": {
-      "citations": 55,
+      "citations": 56,
       "stars": 24
     },
     "dul": {
