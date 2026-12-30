@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "total_citations": 1044,
   "papers": {
     "qmf": {
@@ -12,7 +12,7 @@
     },
     "empo": {
       "citations": 151,
-      "stars": 105
+      "stars": 106
     },
     "cml": {
       "citations": 100,
